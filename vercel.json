@@ -1,0 +1,1 @@
+{ "functions": { "api/classify.py": { "maxDuration": 30 } } }
